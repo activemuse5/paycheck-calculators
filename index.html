@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Paycheck Calculators — Take-Home Pay, Salary, Overtime &amp; 401(k) (Free)</title>
+<meta name="description" content="Free paycheck calculators: salary to take-home pay, hourly and overtime pay, reverse paycheck, pay raise and 401(k) impact. Estimates only." />
+<link rel="canonical" href="https://activemuse5.github.io/paycheck-calculators/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Paycheck Calculators — Take-Home Pay, Salary, Overtime &amp; 401(k) (Free)" />
+<meta property="og:description" content="Free paycheck calculators: salary to take-home pay, hourly and overtime pay, reverse paycheck, pay raise and 401(k) impact. Estimates only." />
+<meta property="og:url" content="https://activemuse5.github.io/paycheck-calculators/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Paycheck Calculators — Take-Home Pay, Salary, Overtime &amp; 401(k) (Free)" />
+<meta name="twitter:description" content="Free paycheck calculators: salary to take-home pay, hourly and overtime pay, reverse paycheck, pay raise and 401(k) impact. Estimates only." />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Paycheck Calculators",
+      "url": "https://activemuse5.github.io/paycheck-calculators/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free paycheck calculators: salary to take-home pay, hourly and overtime pay, reverse paycheck, pay raise and 401(k) impact. Estimates only."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How is my take-home pay calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Take-home pay is your gross pay minus federal income tax, Social Security and Medicare (FICA), any pre-tax deductions such as a 401(k), and state tax. Federal income tax uses the 2026 brackets and the standard deduction for your filing status — for a single filer in 2026 that deduction is $16,100 — so a $65,000 salary is taxed on $48,900 of taxable income. The calculators on this page show every line, so you can see exactly where each dollar goes." } },
+        { "@type": "Question", "name": "What is FICA on my paycheck?", "acceptedAnswer": { "@type": "Answer", "text": "FICA is the Federal Insurance Contributions Act tax: Social Security at 6.2% of wages up to the 2026 wage base of $184,500 (a maximum of $11,439.00 a year) plus Medicare at 1.45% of all wages, with no cap. On top of that, an additional 0.9% Medicare tax applies to wages over $200,000 for single and head-of-household filers, $250,000 for married couples filing jointly, and $125,000 for married filing separately." } },
+        { "@type": "Question", "name": "Why is state tax only an estimate here?", "acceptedAnswer": { "@type": "Answer", "text": "Every US state taxes income differently — some have no income tax at all, others have flat rates, and most have their own brackets, deductions and local taxes. This page has no state tax table, so it asks you to enter your own flat state rate as a percentage of gross pay and labels the result an estimate. For your exact state withholding, check your state's tax agency or your employer's payroll department." } },
+        { "@type": "Question", "name": "Does a 401(k) contribution lower my FICA taxes?", "acceptedAnswer": { "@type": "Answer", "text": "No. A 401(k)-style pre-tax contribution lowers your federal income tax only — it reduces the taxable income the federal brackets apply to. Social Security and Medicare are still calculated on your full gross pay, so they do not change when you raise your 401(k) contribution. On a $70,000 salary, contributing 10% saves $1,190.00 a year in federal tax while Social Security stays at $4,340.00." } },
+        { "@type": "Question", "name": "How is overtime taxed?", "acceptedAnswer": { "@type": "Answer", "text": "Overtime pay is taxed exactly like regular pay — there is no special overtime tax rate. It is added to your gross pay and taxed through the same federal brackets and FICA rates. It can feel more heavily taxed because a bigger paycheck can push part of that week's pay into a higher marginal bracket for withholding purposes, and because your employer's payroll system annualises that one large check. Over the year, the tax on the overtime is just the tax on the extra income it represents." } },
+        { "@type": "Question", "name": "What is the 2026 Social Security wage base?", "acceptedAnswer": { "@type": "Answer", "text": "The 2026 Social Security wage base is $184,500 — up from $176,100 in 2025. Social Security tax of 6.2% applies only to wages up to that amount, so the most any employee pays in Social Security tax in 2026 is $11,439.00. Wages above $184,500 are still subject to Medicare tax at 1.45%, plus the additional 0.9% Medicare tax above the $200,000 / $250,000 / $125,000 thresholds." } },
+        { "@type": "Question", "name": "Is this tax advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates based on the 2026 federal brackets, the 2026 standard deduction and the published FICA rules, using the inputs you enter. They do not know your exact withholding elections, state and local taxes, or other deductions, and they are not tax advice. For your actual withholding or a tax decision, check the IRS website or talk to a qualified tax professional." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#4f46e5; --accent-dark:#4338ca;
+    --tint:#eef2ff; --tint-line:#c7d2fe; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  /* Sticky nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  /* Hero */
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  /* Sections */
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  /* Tool cards */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .help{margin:10px 0 0;font-size:.87rem;color:var(--muted)}
+  .help b{color:var(--accent-dark)}
+  /* Guides */
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  /* FAQ */
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  /* More calculators */
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  /* Trust */
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0;color:var(--muted);font-size:.93rem}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
+      Paycheck Calculators
+    </a>
+    <a class="nl" href="#tools">Calculators</a>
+    <a class="nl" href="#guides">Guides</a>
+    <a class="nl" href="#faq">FAQ</a>
+    <a class="nl" href="#about">About</a>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+  <header class="hero">
+    <h1>Paycheck Calculators — Take-Home Pay, Salary, Overtime &amp; 401(k)</h1>
+    <p>Six free paycheck calculators that show every line of your pay: a paycheck calculator for salaried staff, a take-home pay calculator for hourly workers, an overtime paycheck calculator, and tools that answer "how much will my paycheck be", "what salary do I need for this take-home pay", "how much of a raise do I keep", and what a 401(k) contribution really costs per check. Every result is an estimate for planning — never tax advice.</p>
+    <div class="chips" aria-label="2026 figures used by all calculators">
+      <span class="chip">2026 federal brackets</span>
+      <span class="chip">Standard deduction <b>$16,100</b> single</span>
+      <span class="chip">SS wage base <b>$184,500</b></span>
+      <span class="chip">Free · No sign-up · Runs in your browser</span>
+    </div>
+    <p class="start">Start here: <a href="#tool-salary">Tool 1 — Salary Paycheck Calculator</a> — enter your salary and see your take-home pay per paycheck.</p>
+    <p>All figures use the 2026 IRS rules (Rev. Proc. 2025-32): the 2026 federal brackets, standard deductions and FICA limits shown on this page. The pre-tax deduction field is 401(k)-style only — it lowers federal income tax but not FICA. HSA-style deductions, which are exempt from FICA as well, are <b>not</b> modelled.</p>
+  </header>
+
+  <section id="tools">
+    <h2 class="sec">The six paycheck calculators</h2>
+    <p class="secsub">All six tools run on the same 2026 federal engine: marginal brackets on taxable income after the standard deduction, Social Security at 6.2% up to the $184,500 wage base, Medicare at 1.45% plus the 0.9% additional Medicare tax above the filing-status threshold. State tax is a flat rate you enter yourself — an estimate, because this page has no state tax table. Change any input and the result updates instantly.</p>
+
+    <div class="grid">
+
+      <!-- 1. Salary Paycheck -->
+      <article class="tool" id="tool-salary">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/></svg></div>
+          <div><h3>1. Salary Paycheck Calculator</h3><p>Annual salary in — take-home pay per paycheck out, line by line.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="s1-salary">Annual salary ($)</label><input id="s1-salary" type="number" inputmode="decimal" value="65000" min="0" step="any"></div>
+          <div class="field"><label for="s1-freq">Pay frequency</label>
+            <select id="s1-freq">
+              <option value="52">Weekly (52)</option>
+              <option value="26" selected>Biweekly (26)</option>
+              <option value="24">Semimonthly (24)</option>
+              <option value="12">Monthly (12)</option>
+            </select></div>
+          <div class="field"><label for="s1-status">Filing status</label>
+            <select id="s1-status">
+              <option value="single" selected>Single</option>
+              <option value="mfj">Married filing jointly</option>
+              <option value="hoh">Head of household</option>
+              <option value="mfs">Married filing separately</option>
+            </select></div>
+          <div class="field"><label for="s1-pretax">Pre-tax deductions ($ / yr, 401(k)-style)</label><input id="s1-pretax" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+          <div class="field"><label for="s1-state">State tax (% of gross, estimate)</label><input id="s1-state" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Net pay per paycheck (estimate)</div>
+          <div class="big"><span id="s1-netpp">$2,092.60</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="s1-grosspp">$2,500.00</div><div class="k">Gross per paycheck</div></div>
+            <div class="stat"><div class="v" id="s1-taxable">$48,900.00</div><div class="k">Taxable income / yr</div></div>
+            <div class="stat"><div class="v" id="s1-fed">$5,620.00</div><div class="k">Federal tax / yr</div></div>
+            <div class="stat"><div class="v" id="s1-ss">$4,030.00</div><div class="k">Social Security / yr</div></div>
+            <div class="stat"><div class="v" id="s1-med">$942.50</div><div class="k">Medicare / yr</div></div>
+            <div class="stat"><div class="v" id="s1-stateout">$0.00</div><div class="k">State tax / yr (estimate)</div></div>
+            <div class="stat"><div class="v" id="s1-total">$10,592.50</div><div class="k">Total tax / yr</div></div>
+            <div class="stat"><div class="v" id="s1-netyr">$54,407.50</div><div class="k">Net pay / yr</div></div>
+          </div>
+          <p class="formula">How it works: <code>taxable = gross − pre-tax − standard deduction</code>, federal tax applies the 2026 marginal brackets to taxable income, FICA applies to full gross pay, and each tax line is rounded to the cent before the total is added up.</p>
+        </div>
+        <p class="help">Estimate only — your employer's withholding also depends on your W-4 elections. State tax here is your own flat rate on gross pay; there is no state table on this page.</p>
+      </article>
+
+      <!-- 2. Hourly Paycheck -->
+      <article class="tool" id="tool-hourly">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div><h3>2. Hourly Paycheck Calculator</h3><p>Hourly rate and hours in — annual gross and take-home pay out.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="s2-rate">Hourly rate ($)</label><input id="s2-rate" type="number" inputmode="decimal" value="25" min="0" step="any"></div>
+          <div class="field"><label for="s2-hours">Hours per week</label><input id="s2-hours" type="number" inputmode="decimal" value="40" min="0" step="any"></div>
+          <div class="field"><label for="s2-freq">Pay frequency</label>
+            <select id="s2-freq">
+              <option value="52">Weekly (52)</option>
+              <option value="26" selected>Biweekly (26)</option>
+              <option value="24">Semimonthly (24)</option>
+              <option value="12">Monthly (12)</option>
+            </select></div>
+          <div class="field"><label for="s2-status">Filing status</label>
+            <select id="s2-status">
+              <option value="single" selected>Single</option>
+              <option value="mfj">Married filing jointly</option>
+              <option value="hoh">Head of household</option>
+              <option value="mfs">Married filing separately</option>
+            </select></div>
+          <div class="field"><label for="s2-pretax">Pre-tax deductions ($ / yr, 401(k)-style)</label><input id="s2-pretax" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+          <div class="field"><label for="s2-state">State tax (% of gross, estimate)</label><input id="s2-state" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Net pay per paycheck (estimate)</div>
+          <div class="big"><span id="s2-netpp">$1,690.85</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="s2-grossyr">$52,000.00</div><div class="k">Annual gross pay</div></div>
+            <div class="stat"><div class="v" id="s2-grosspp">$2,000.00</div><div class="k">Gross per paycheck</div></div>
+            <div class="stat"><div class="v" id="s2-taxable">$35,900.00</div><div class="k">Taxable income / yr</div></div>
+            <div class="stat"><div class="v" id="s2-fed">$4,060.00</div><div class="k">Federal tax / yr</div></div>
+            <div class="stat"><div class="v" id="s2-ss">$3,224.00</div><div class="k">Social Security / yr</div></div>
+            <div class="stat"><div class="v" id="s2-med">$754.00</div><div class="k">Medicare / yr</div></div>
+            <div class="stat"><div class="v" id="s2-total">$8,038.00</div><div class="k">Total tax / yr</div></div>
+            <div class="stat"><div class="v" id="s2-netyr">$43,962.00</div><div class="k">Net pay / yr</div></div>
+          </div>
+          <p class="formula">How it works: <code>annual gross = rate × hours per week × 52</code>, then the same 2026 federal engine as Tool 1. Hours above 40 a week are priced in Tool 3 if your employer pays an overtime premium.</p>
+        </div>
+        <p class="help">Estimate only. This tool assumes the same hours every week of the year — for variable schedules, use your average week.</p>
+      </article>
+
+      <!-- 3. Overtime Paycheck -->
+      <article class="tool" id="tool-overtime">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
+          <div><h3>3. Overtime Paycheck Calculator</h3><p>Regular hours plus overtime at 1.5× — see what the extra hours really pay.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="s3-rate">Hourly rate ($)</label><input id="s3-rate" type="number" inputmode="decimal" value="22" min="0" step="any"></div>
+          <div class="field"><label for="s3-reg">Regular hours / week</label><input id="s3-reg" type="number" inputmode="decimal" value="40" min="0" step="any"></div>
+          <div class="field"><label for="s3-ot">Overtime hours / week</label><input id="s3-ot" type="number" inputmode="decimal" value="8" min="0" step="any"></div>
+          <div class="field"><label for="s3-mult">Overtime multiplier (×)</label><input id="s3-mult" type="number" inputmode="decimal" value="1.5" min="0" step="any"></div>
+          <div class="field"><label for="s3-freq">Pay frequency</label>
+            <select id="s3-freq">
+              <option value="52" selected>Weekly (52)</option>
+              <option value="26">Biweekly (26)</option>
+              <option value="24">Semimonthly (24)</option>
+              <option value="12">Monthly (12)</option>
+            </select></div>
+          <div class="field"><label for="s3-status">Filing status</label>
+            <select id="s3-status">
+              <option value="single" selected>Single</option>
+              <option value="mfj">Married filing jointly</option>
+              <option value="hoh">Head of household</option>
+              <option value="mfs">Married filing separately</option>
+            </select></div>
+          <div class="field"><label for="s3-pretax">Pre-tax deductions ($ / yr, 401(k)-style)</label><input id="s3-pretax" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+          <div class="field"><label for="s3-state">State tax (% of gross, estimate)</label><input id="s3-state" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Net pay per paycheck (estimate)</div>
+          <div class="big"><span id="s3-netpp">$961.13</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="s3-regpay">$880.00</div><div class="k">Regular pay / week</div></div>
+            <div class="stat"><div class="v" id="s3-otpay">$264.00</div><div class="k">Overtime pay / week</div></div>
+            <div class="stat"><div class="v" id="s3-grosswk">$1,144.00</div><div class="k">Gross / week</div></div>
+            <div class="stat"><div class="v" id="s3-grossyr">$59,488.00</div><div class="k">Annual gross pay</div></div>
+            <div class="stat"><div class="v" id="s3-fed">$4,958.56</div><div class="k">Federal tax / yr</div></div>
+            <div class="stat"><div class="v" id="s3-ss">$3,688.26</div><div class="k">Social Security / yr</div></div>
+            <div class="stat"><div class="v" id="s3-med">$862.58</div><div class="k">Medicare / yr</div></div>
+            <div class="stat"><div class="v" id="s3-total">$9,509.40</div><div class="k">Total tax / yr</div></div>
+            <div class="stat"><div class="v" id="s3-netyr">$49,978.60</div><div class="k">Net pay / yr</div></div>
+          </div>
+          <p class="formula">How it works: <code>weekly gross = rate × regular hrs + rate × multiplier × OT hrs</code>, annualised over 52 weeks, then taxed through the same 2026 engine. Overtime is taxed exactly like regular pay — there is no special overtime tax rate.</p>
+        </div>
+        <p class="help">Estimate only. The default 1.5× multiplier is the common US overtime premium; set 2× if your employer pays double time.</p>
+      </article>
+
+      <!-- 4. Reverse Paycheck -->
+      <article class="tool" id="tool-reverse">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13l-3-3"/><path d="M20 17H7l3 3"/></svg></div>
+          <div><h3>4. Reverse Paycheck Calculator</h3><p>Start from the take-home pay you need — get the gross salary that produces it.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="s4-target">Desired take-home ($ / month)</label><input id="s4-target" type="number" inputmode="decimal" value="4000" min="0" step="any"></div>
+          <div class="field"><label for="s4-freq">Pay frequency</label>
+            <select id="s4-freq">
+              <option value="52">Weekly (52)</option>
+              <option value="26" selected>Biweekly (26)</option>
+              <option value="24">Semimonthly (24)</option>
+              <option value="12">Monthly (12)</option>
+            </select></div>
+          <div class="field"><label for="s4-status">Filing status</label>
+            <select id="s4-status">
+              <option value="single" selected>Single</option>
+              <option value="mfj">Married filing jointly</option>
+              <option value="hoh">Head of household</option>
+              <option value="mfs">Married filing separately</option>
+            </select></div>
+          <div class="field"><label for="s4-pretax">Pre-tax deductions ($ / yr, 401(k)-style)</label><input id="s4-pretax" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+          <div class="field"><label for="s4-state">State tax (% of gross, estimate)</label><input id="s4-state" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Required gross salary / yr (estimate)</div>
+          <div class="big"><span id="s4-grossyr">$57,025.51</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="s4-grosspp">$2,193.29</div><div class="k">Gross per paycheck</div></div>
+            <div class="stat"><div class="v" id="s4-fed">$4,663.06</div><div class="k">Federal tax / yr</div></div>
+            <div class="stat"><div class="v" id="s4-ss">$3,535.58</div><div class="k">Social Security / yr</div></div>
+            <div class="stat"><div class="v" id="s4-med">$826.87</div><div class="k">Medicare / yr</div></div>
+            <div class="stat"><div class="v" id="s4-stateout">$0.00</div><div class="k">State tax / yr (estimate)</div></div>
+            <div class="stat"><div class="v" id="s4-total">$9,025.51</div><div class="k">Total tax / yr</div></div>
+            <div class="stat"><div class="v" id="s4-netyr">$48,000.00</div><div class="k">Net pay / yr</div></div>
+            <div class="stat"><div class="v" id="s4-netpp">$1,846.15</div><div class="k">Net per paycheck</div></div>
+          </div>
+          <p class="formula">How it works: the tool runs the same 2026 engine backwards — it searches gross salaries until the calculated net equals your target take-home to the cent.</p>
+        </div>
+        <p class="help">Estimate only. Useful for negotiating a salary from a monthly budget: enter the take-home you need and quote the gross figure it returns.</p>
+      </article>
+
+      <!-- 5. Pay Raise -->
+      <article class="tool" id="tool-raise">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19 10 11l4 3 6-8"/><path d="M15 6h5v5"/></svg></div>
+          <div><h3>5. Pay Raise Calculator</h3><p>How much of a raise do you actually keep? Compare net pay before and after.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="s5-cur">Current salary ($ / yr)</label><input id="s5-cur" type="number" inputmode="decimal" value="60000" min="0" step="any"></div>
+          <div class="field"><label for="s5-new">New salary ($ / yr)</label><input id="s5-new" type="number" inputmode="decimal" value="66000" min="0" step="any"></div>
+          <div class="field"><label for="s5-freq">Pay frequency</label>
+            <select id="s5-freq">
+              <option value="52">Weekly (52)</option>
+              <option value="26" selected>Biweekly (26)</option>
+              <option value="24">Semimonthly (24)</option>
+              <option value="12">Monthly (12)</option>
+            </select></div>
+          <div class="field"><label for="s5-status">Filing status</label>
+            <select id="s5-status">
+              <option value="single" selected>Single</option>
+              <option value="mfj">Married filing jointly</option>
+              <option value="hoh">Head of household</option>
+              <option value="mfs">Married filing separately</option>
+            </select></div>
+          <div class="field"><label for="s5-pretax">Pre-tax deductions ($ / yr, 401(k)-style)</label><input id="s5-pretax" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+          <div class="field"><label for="s5-state">State tax (% of gross, estimate)</label><input id="s5-state" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Extra take-home per paycheck (estimate)</div>
+          <div class="big"><span id="s5-gainpp">+$185.42</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="s5-curnet">$50,390.00</div><div class="k">Current net / yr</div></div>
+            <div class="stat"><div class="v" id="s5-newnet">$55,211.00</div><div class="k">New net / yr</div></div>
+            <div class="stat"><div class="v" id="s5-curpp">$1,938.08</div><div class="k">Current net per paycheck</div></div>
+            <div class="stat"><div class="v" id="s5-newpp">$2,123.50</div><div class="k">New net per paycheck</div></div>
+            <div class="stat"><div class="v" id="s5-gaingross">+$6,000.00</div><div class="k">Gross gain / yr</div></div>
+            <div class="stat"><div class="v" id="s5-gainnet">+$4,821.00</div><div class="k">Net gain / yr</div></div>
+          </div>
+          <p class="formula">How it works: both salaries are run through the same 2026 engine and the two net figures are compared. A raise never cuts your take-home pay — only the slice of income inside a higher bracket is taxed at the higher rate.</p>
+        </div>
+        <p class="help">Estimate only. Guide 3 below walks through this exact $60,000 → $66,000 example line by line.</p>
+      </article>
+
+      <!-- 6. 401(k) Impact -->
+      <article class="tool" id="tool-401k">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21v-8a7 7 0 0 1 14 0v8"/><path d="M3 21h18"/><path d="M12 9V5"/><circle cx="12" cy="4" r="1"/></svg></div>
+          <div><h3>6. 401(k) Contribution Impact Calculator</h3><p>What a 401(k) contribution saves in tax — and what it really costs per check.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="s6-salary">Annual salary ($)</label><input id="s6-salary" type="number" inputmode="decimal" value="70000" min="0" step="any"></div>
+          <div class="field"><label for="s6-pct">401(k) contribution (% of salary)</label><input id="s6-pct" type="number" inputmode="decimal" value="10" min="0" step="any"></div>
+          <div class="field"><label for="s6-freq">Pay frequency</label>
+            <select id="s6-freq">
+              <option value="52">Weekly (52)</option>
+              <option value="26" selected>Biweekly (26)</option>
+              <option value="24">Semimonthly (24)</option>
+              <option value="12">Monthly (12)</option>
+            </select></div>
+          <div class="field"><label for="s6-status">Filing status</label>
+            <select id="s6-status">
+              <option value="single" selected>Single</option>
+              <option value="mfj">Married filing jointly</option>
+              <option value="hoh">Head of household</option>
+              <option value="mfs">Married filing separately</option>
+            </select></div>
+          <div class="field"><label for="s6-state">State tax (% of gross, estimate)</label><input id="s6-state" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Federal tax saved per year (estimate)</div>
+          <div class="big"><span id="s6-saved">$1,190.00</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="s6-contrib">$7,000.00</div><div class="k">Contribution / yr</div></div>
+            <div class="stat"><div class="v" id="s6-contribpp">$269.23</div><div class="k">Into 401(k) per paycheck</div></div>
+            <div class="stat"><div class="v" id="s6-fed0">$6,570.00</div><div class="k">Federal tax at 0%</div></div>
+            <div class="stat"><div class="v" id="s6-fedc">$5,380.00</div><div class="k">Federal tax with contribution</div></div>
+            <div class="stat"><div class="v" id="s6-ss">$4,340.00</div><div class="k">Social Security (unchanged)</div></div>
+            <div class="stat"><div class="v" id="s6-med">$1,015.00</div><div class="k">Medicare / yr</div></div>
+            <div class="stat"><div class="v" id="s6-totalc">$10,735.00</div><div class="k">Total tax with contribution</div></div>
+            <div class="stat"><div class="v" id="s6-net0">$58,075.00</div><div class="k">Take-home at 0% / yr</div></div>
+            <div class="stat"><div class="v" id="s6-netc">$52,265.00</div><div class="k">Cash take-home with contribution / yr</div></div>
+            <div class="stat"><div class="v" id="s6-netcpp">$2,010.19</div><div class="k">Cash take-home per paycheck</div></div>
+            <div class="stat"><div class="v" id="s6-drop">$5,810.00</div><div class="k">Take-home drop / yr</div></div>
+            <div class="stat"><div class="v" id="s6-droppp">$223.46</div><div class="k">Take-home drop per paycheck</div></div>
+          </div>
+          <p class="formula">How it works: the contribution lowers federal taxable income only — Social Security and Medicare are still charged on full gross pay, so they do not move. Cash take-home = gross − contribution − total tax.</p>
+        </div>
+        <p class="help">Estimate only — this tool shows the tax effect of a contribution, not investment returns, employer matches or withdrawal taxes. It is not financial or tax advice.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="guides">
+    <h2 class="sec">Paycheck guides</h2>
+    <p class="secsub">Three short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above.</p>
+
+    <article class="guide">
+      <h3>Guide 1 — How to calculate your paycheck by hand</h3>
+      <p>You can reproduce any paycheck on paper in five steps. Start with gross pay for the period — your annual salary divided by the number of paychecks. Then work out taxable income: gross pay minus any pre-tax deductions (such as a 401(k)) and minus the standard deduction for your filing status. In 2026 that deduction is $16,100 for a single filer, $32,200 married filing jointly, $24,150 head of household and $16,100 married filing separately.</p>
+      <p>Next, apply the federal brackets to taxable income — marginally, slice by slice, never as one flat rate on the whole amount. Then FICA: Social Security at 6.2% of gross pay (only up to the $184,500 wage base) and Medicare at 1.45% of all gross pay, plus 0.9% extra Medicare above the high-earner thresholds. Note that FICA is charged on full gross pay even when a 401(k) contribution has reduced your taxable income. Finally, subtract any state tax, add up the tax lines, and take the total away from gross pay. Divide the annual figures by your pay periods to get the per-paycheck amounts.</p>
+      <p class="worked"><b>Worked example:</b> a $65,000 salary, paid biweekly, single filer, no pre-tax deductions. Gross per paycheck: $65,000 ÷ 26 = <b>$2,500.00</b>. Taxable income: $65,000 − $16,100 standard deduction = <b>$48,900</b>. Federal tax: 10% of $12,400 = $1,240, plus 12% of the next $36,500 = $4,380, giving <b>$5,620.00</b>. Social Security: 6.2% of $65,000 = <b>$4,030.00</b>. Medicare: 1.45% of $65,000 = <b>$942.50</b>. Total tax $5,620.00 + $4,030.00 + $942.50 = <b>$10,592.50</b>; annual net $65,000 − $10,592.50 = <b>$54,407.50</b>; per paycheck $54,407.50 ÷ 26 = <b>$2,092.60</b>.</p>
+      <p class="cta">Check your own salary in <a href="#tool-salary">Tool 1 — Salary Paycheck Calculator</a>.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 2 — Why your first paycheck is smaller than you expected</h3>
+      <p>A job offer quotes gross pay; your bank account receives net pay, and the gap surprises almost everyone the first time. Read a pay stub top to bottom and the gap explains itself. The first line is gross pay — your salary or hours times rate for that period, before anything is taken out. Everything below it is a deduction, and they fall into four groups.</p>
+      <p><b>Federal income tax</b> is usually the biggest line. It is withheld using the 2026 brackets and your W-4 elections, after the standard deduction is accounted for — which is why two people on the same salary can see different federal lines. <b>FICA</b> is two lines that are easy to miss because they never change rate: Social Security at 6.2% (until your wages pass $184,500 for the year) and Medicare at 1.45% with no cap. Together they take 7.65% of nearly every paycheck in America. <b>Pre-tax deductions</b> come out before federal tax: a 401(k) contribution, and often health insurance premiums. They shrink your take-home twice over — the money itself leaves the check, even though the 401(k) part also lowers your federal tax. <b>State tax</b> depends entirely on where you live: some states take nothing, others take a flat percentage or run their own brackets, and a few cities add a local tax on top. On this page state tax is a flat rate you enter yourself, labelled an estimate, because there is no single state table to copy.</p>
+      <p>Two timing effects make a <i>first</i> paycheck smaller still. If you start mid-period, the first check may cover fewer days than a full period. And some employers hold the first check until the end of the following period, so the first deposit can look late as well as small. Neither means the maths is wrong — compare the stub's gross line against your offer letter, then check each deduction line against the rates above.</p>
+      <p class="worked"><b>Worked example:</b> on a $52,000 salary ($25/hour, 40 hours a week, single filer), the biweekly gross is <b>$2,000.00</b> — but federal tax of $4,060.00 a year, Social Security of $3,224.00 and Medicare of $754.00 bring the annual net to <b>$43,962.00</b>, so the biweekly deposit is <b>$1,690.85</b>, about 15.5% less than the gross figure on the offer.</p>
+      <p class="cta">Run your own numbers in <a href="#tool-hourly">Tool 2 — Hourly Paycheck Calculator</a> or <a href="#tool-salary">Tool 1 — Salary Paycheck Calculator</a>.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 3 — How much of a raise do you actually keep?</h3>
+      <p>"A raise will push me into a higher bracket and I'll take home less" is the most persistent myth in personal tax. It cannot happen under a marginal bracket system. When your income crosses into a higher bracket, only the dollars <i>inside</i> that higher bracket are taxed at the higher rate — every dollar below the threshold keeps the rate it already had. A raise always increases take-home pay; the only real question is how much of it you keep.</p>
+      <p>What you keep depends on which brackets the new money passes through, plus FICA: 7.65% of the raise goes to Social Security and Medicare until the Social Security wage base is reached, then 1.45% above it. For a single filer in 2026, a raise that sits entirely inside the 22% bracket loses 22% + 7.65% ≈ 29.65% to federal tax and FICA, so you keep about 70 cents of each extra dollar before any state tax. A raise that straddles a bracket boundary keeps a blended amount — part taxed at the old rate, part at the new.</p>
+      <p class="worked"><b>Worked example:</b> a raise from $60,000 to $66,000, single filer, paid biweekly. At $60,000 the net is <b>$50,390.00</b> a year ($1,938.08 per paycheck); at $66,000 the net is <b>$55,211.00</b> a year ($2,123.50 per paycheck). The $6,000 gross raise becomes <b>+$4,821.00</b> of net pay — <b>+$185.42 per biweekly paycheck</b>. You keep about 80% of this raise, because most of the new money is still taxed at 12%, with only the top slice reaching the 22% bracket.</p>
+      <p class="cta">Try your own raise in <a href="#tool-raise">Tool 5 — Pay Raise Calculator</a>.</p>
+    </article>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec">Frequently asked questions</h2>
+    <p class="secsub">Straight answers on take-home pay, FICA and what these estimates can and cannot tell you.</p>
+
+    <details>
+      <summary>How is my take-home pay calculated?</summary>
+      <div class="ans">Take-home pay is your gross pay minus federal income tax, Social Security and Medicare (FICA), any pre-tax deductions such as a 401(k), and state tax. Federal income tax uses the 2026 brackets and the standard deduction for your filing status — for a single filer in 2026 that deduction is $16,100 — so a $65,000 salary is taxed on $48,900 of taxable income. The calculators on this page show every line, so you can see exactly where each dollar goes.</div>
+    </details>
+    <details>
+      <summary>What is FICA on my paycheck?</summary>
+      <div class="ans">FICA is the Federal Insurance Contributions Act tax: Social Security at 6.2% of wages up to the 2026 wage base of $184,500 (a maximum of $11,439.00 a year) plus Medicare at 1.45% of all wages, with no cap. On top of that, an additional 0.9% Medicare tax applies to wages over $200,000 for single and head-of-household filers, $250,000 for married couples filing jointly, and $125,000 for married filing separately.</div>
+    </details>
+    <details>
+      <summary>Why is state tax only an estimate here?</summary>
+      <div class="ans">Every US state taxes income differently — some have no income tax at all, others have flat rates, and most have their own brackets, deductions and local taxes. This page has no state tax table, so it asks you to enter your own flat state rate as a percentage of gross pay and labels the result an estimate. For your exact state withholding, check your state's tax agency or your employer's payroll department.</div>
+    </details>
+    <details>
+      <summary>Does a 401(k) contribution lower my FICA taxes?</summary>
+      <div class="ans">No. A 401(k)-style pre-tax contribution lowers your federal income tax only — it reduces the taxable income the federal brackets apply to. Social Security and Medicare are still calculated on your full gross pay, so they do not change when you raise your 401(k) contribution. On a $70,000 salary, contributing 10% saves $1,190.00 a year in federal tax while Social Security stays at $4,340.00.</div>
+    </details>
+    <details>
+      <summary>How is overtime taxed?</summary>
+      <div class="ans">Overtime pay is taxed exactly like regular pay — there is no special overtime tax rate. It is added to your gross pay and taxed through the same federal brackets and FICA rates. It can feel more heavily taxed because a bigger paycheck can push part of that week's pay into a higher marginal bracket for withholding purposes, and because your employer's payroll system annualises that one large check. Over the year, the tax on the overtime is just the tax on the extra income it represents.</div>
+    </details>
+    <details>
+      <summary>What is the 2026 Social Security wage base?</summary>
+      <div class="ans">The 2026 Social Security wage base is $184,500 — up from $176,100 in 2025. Social Security tax of 6.2% applies only to wages up to that amount, so the most any employee pays in Social Security tax in 2026 is $11,439.00. Wages above $184,500 are still subject to Medicare tax at 1.45%, plus the additional 0.9% Medicare tax above the $200,000 / $250,000 / $125,000 thresholds.</div>
+    </details>
+    <details>
+      <summary>Is this tax advice?</summary>
+      <div class="ans">No. These calculators give estimates based on the 2026 federal brackets, the 2026 standard deduction and the published FICA rules, using the inputs you enter. They do not know your exact withholding elections, state and local taxes, or other deductions, and they are not tax advice. For your actual withholding or a tax decision, check the IRS website or talk to a qualified tax professional.</div>
+    </details>
+  </section>
+
+  <section id="more">
+    <h2 class="sec">More free calculators</h2>
+    <p class="secsub">The rest of the Activemuse5 tools family — same deal: free, no sign-up, everything runs in your browser.</p>
+    <div class="links">
+      <a href="https://activemuse5.github.io/">Activemuse5 Tools</a>
+      <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a>
+      <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a>
+      <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a>
+      <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a>
+      <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a>
+      <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a>
+      <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+      <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
+      <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec">About this site</h2>
+    <div class="trust">
+      <div class="box">
+        <h3>About</h3>
+        <p>Paycheck Calculators is a free set of six paycheck planning tools: a salary paycheck calculator, an hourly paycheck calculator, an overtime paycheck calculator, a reverse paycheck calculator (take-home pay back to gross salary), a pay raise calculator, and a 401(k) contribution impact calculator. Every tool shows each tax line separately — federal income tax under the 2026 brackets and standard deduction (Rev. Proc. 2025-32), Social Security, Medicare and your own state estimate — so you can follow exactly where each dollar of a paycheck goes. Results are estimates for planning only, and they are never tax advice.</p>
+      </div>
+      <div class="box">
+        <h3>Privacy</h3>
+        <p>These calculators run 100% in your browser. Nothing you type is uploaded, stored or tracked by this page — there is no account, no form submission and no analytics. The page carries the Google AdSense code (publisher ca-pub-4967536462781212), but ads are not active yet: the AdSense review is still pending, and ads will not run until that review passes. If ads are enabled in future, Google may use cookies to serve them, as described in Google's own privacy policy. Closing the tab clears everything.</p>
+      </div>
+      <div class="box">
+        <h3>Terms</h3>
+        <p>Use these tools for planning estimates only. Figures are based on the 2026 federal rules shown on this page — the 2026 brackets, standard deductions and FICA limits — and on the inputs you enter. State tax is a flat rate you enter yourself as an estimate: this page has no state income-tax table, models no self-employment tax and no local tax, and its pre-tax field covers 401(k)-style deductions only (HSA-style deductions, which are also exempt from FICA, are not modelled). Nothing here is tax advice. We accept no liability for withholding, salary-negotiation or other decisions made based on these estimates — for your actual withholding, check the IRS website or a qualified tax professional.</p>
+      </div>
+      <div class="box">
+        <h3>Affiliate Disclosure</h3>
+        <p>This site currently carries no affiliate links and earns no commission on any product or service mentioned. If affiliate links are ever added, they will be labelled as such on this page before they go live, and they will never change a calculator's formula or result.</p>
+      </div>
+      <div class="box">
+        <h3>Contact</h3>
+        <p>Spotted a wrong number, a bracket you would calculate differently, or a tool you wish existed? Email <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> with the calculator name and the inputs you used, and the number will be checked against the 2026 rules published on this page.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Paycheck Calculators — free, no sign-up, runs 100% in your browser.</strong></p>
+    <p>Revenue $0.00 — traffic no data — monetization not active.</p>
+    <p>Estimates only — never tax advice. Verify important figures with the IRS or a qualified tax professional.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+  function sel(id){ return document.getElementById(id).value; }
+  function set(id, txt){ document.getElementById(id).textContent = txt; }
+  function r2(v){ return Math.round((v + Number.EPSILON) * 100) / 100; }
+  function f2(v){ return v.toLocaleString("en-US",{minimumFractionDigits:2, maximumFractionDigits:2}); }
+  function money(v){ return "$" + f2(v); }
+  function signed(v){ return (v < 0 ? "-$" : "+$") + f2(Math.abs(v)); }
+  function on(id, fn){ document.getElementById(id).addEventListener("input", fn); document.getElementById(id).addEventListener("change", fn); }
+
+  /* ---- 2026 federal engine (Rev. Proc. 2025-32) ---- */
+  var BRACKETS = {
+    single: [[12400,.10],[50400,.12],[105700,.22],[201775,.24],[256225,.32],[640600,.35],[Infinity,.37]],
+    mfj:    [[24800,.10],[100800,.12],[211400,.22],[403550,.24],[512450,.32],[768700,.35],[Infinity,.37]],
+    hoh:    [[17700,.10],[67450,.12],[105700,.22],[201750,.24],[256200,.32],[640600,.35],[Infinity,.37]],
+    mfs:    [[12400,.10],[50400,.12],[105700,.22],[201775,.24],[256225,.32],[384350,.35],[Infinity,.37]]
+  };
+  var STD = { single:16100, mfj:32200, hoh:24150, mfs:16100 };
+  var ADDMED = { single:200000, hoh:200000, mfj:250000, mfs:125000 };
+  var SS_BASE = 184500;
+
+  function fedTax(taxable, status){
+    var br = BRACKETS[status], tax = 0, prev = 0, i, cap;
+    for (i = 0; i < br.length; i++){
+      cap = br[i][0];
+      if (taxable > prev) tax += (Math.min(taxable, cap) - prev) * br[i][1];
+      prev = cap;
+      if (taxable <= cap) break;
+    }
+    return tax;
+  }
+  // Each component rounded to 2dp first; total = sum of rounded components; net = gross - total.
+  function calc(gross, status, pretax, statePct){
+    gross = Math.max(0, gross); pretax = Math.max(0, pretax);
+    var taxable = Math.max(0, gross - pretax - STD[status]);
+    var fed = r2(fedTax(taxable, status));
+    var ss = r2(Math.min(gross, SS_BASE) * 0.062);
+    var med = r2(gross * 0.0145 + Math.max(0, gross - ADDMED[status]) * 0.009);
+    var state = r2(gross * statePct / 100);
+    var total = r2(fed + ss + med + state);
+    return { taxable: taxable, fed: fed, ss: ss, med: med, state: state, total: total, net: r2(gross - total) };
+  }
+  function per(amount, periods){ return r2(amount / periods); }
+
+  /* 1. Salary Paycheck */
+  function calcSalary(){
+    var gross = num("s1-salary"), periods = parseInt(sel("s1-freq"), 10);
+    var r = calc(gross, sel("s1-status"), num("s1-pretax"), num("s1-state"));
+    set("s1-netpp", money(per(r.net, periods)));
+    set("s1-grosspp", money(per(gross, periods)));
+    set("s1-taxable", money(r.taxable));
+    set("s1-fed", money(r.fed));
+    set("s1-ss", money(r.ss));
+    set("s1-med", money(r.med));
+    set("s1-stateout", money(r.state));
+    set("s1-total", money(r.total));
+    set("s1-netyr", money(r.net));
+  }
+  ["s1-salary","s1-pretax","s1-state"].forEach(function(id){ on(id, calcSalary); });
+  on("s1-freq", calcSalary); on("s1-status", calcSalary);
+
+  /* 2. Hourly Paycheck */
+  function calcHourly(){
+    var gross = num("s2-rate") * num("s2-hours") * 52;
+    var periods = parseInt(sel("s2-freq"), 10);
+    var r = calc(gross, sel("s2-status"), num("s2-pretax"), num("s2-state"));
+    set("s2-netpp", money(per(r.net, periods)));
+    set("s2-grossyr", money(gross));
+    set("s2-grosspp", money(per(gross, periods)));
+    set("s2-taxable", money(r.taxable));
+    set("s2-fed", money(r.fed));
+    set("s2-ss", money(r.ss));
+    set("s2-med", money(r.med));
+    set("s2-total", money(r.total));
+    set("s2-netyr", money(r.net));
+  }
+  ["s2-rate","s2-hours","s2-pretax","s2-state"].forEach(function(id){ on(id, calcHourly); });
+  on("s2-freq", calcHourly); on("s2-status", calcHourly);
+
+  /* 3. Overtime Paycheck */
+  function calcOvertime(){
+    var rate = num("s3-rate"), reg = num("s3-reg"), ot = num("s3-ot"), mult = num("s3-mult");
+    var regPay = rate * reg, otPay = rate * mult * ot, wk = regPay + otPay, gross = wk * 52;
+    var periods = parseInt(sel("s3-freq"), 10);
+    var r = calc(gross, sel("s3-status"), num("s3-pretax"), num("s3-state"));
+    set("s3-netpp", money(per(r.net, periods)));
+    set("s3-regpay", money(regPay));
+    set("s3-otpay", money(otPay));
+    set("s3-grosswk", money(wk));
+    set("s3-grossyr", money(gross));
+    set("s3-fed", money(r.fed));
+    set("s3-ss", money(r.ss));
+    set("s3-med", money(r.med));
+    set("s3-total", money(r.total));
+    set("s3-netyr", money(r.net));
+  }
+  ["s3-rate","s3-reg","s3-ot","s3-mult","s3-pretax","s3-state"].forEach(function(id){ on(id, calcOvertime); });
+  on("s3-freq", calcOvertime); on("s3-status", calcOvertime);
+
+  /* 4. Reverse Paycheck — bisection on the same engine, to the cent */
+  function calcReverse(){
+    var target = num("s4-target") * 12;
+    var status = sel("s4-status"), pretax = num("s4-pretax"), statePct = num("s4-state");
+    var periods = parseInt(sel("s4-freq"), 10);
+    var lo = 0, hi = Math.max(target * 3 + 100000, 1000), i, mid;
+    for (i = 0; i < 200; i++){
+      mid = (lo + hi) / 2;
+      if (calc(mid, status, pretax, statePct).net < target) lo = mid; else hi = mid;
+    }
+    var gross = r2((lo + hi) / 2), best = gross, d, cand;
+    for (d = -5; d <= 5; d++){
+      cand = r2(gross + d * 0.01);
+      if (Math.abs(calc(cand, status, pretax, statePct).net - target) < Math.abs(calc(best, status, pretax, statePct).net - target)) best = cand;
+    }
+    gross = best;
+    var r = calc(gross, status, pretax, statePct);
+    set("s4-grossyr", money(gross));
+    set("s4-grosspp", money(per(gross, periods)));
+    set("s4-fed", money(r.fed));
+    set("s4-ss", money(r.ss));
+    set("s4-med", money(r.med));
+    set("s4-stateout", money(r.state));
+    set("s4-total", money(r.total));
+    set("s4-netyr", money(r.net));
+    set("s4-netpp", money(per(r.net, periods)));
+  }
+  ["s4-target","s4-pretax","s4-state"].forEach(function(id){ on(id, calcReverse); });
+  on("s4-freq", calcReverse); on("s4-status", calcReverse);
+
+  /* 5. Pay Raise */
+  function calcRaise(){
+    var cur = num("s5-cur"), nw = num("s5-new");
+    var status = sel("s5-status"), pretax = num("s5-pretax"), statePct = num("s5-state");
+    var periods = parseInt(sel("s5-freq"), 10);
+    var rc = calc(cur, status, pretax, statePct), rn = calc(nw, status, pretax, statePct);
+    set("s5-gainpp", signed(per(rn.net - rc.net, periods)));
+    set("s5-curnet", money(rc.net));
+    set("s5-newnet", money(rn.net));
+    set("s5-curpp", money(per(rc.net, periods)));
+    set("s5-newpp", money(per(rn.net, periods)));
+    set("s5-gaingross", signed(r2(nw - cur)));
+    set("s5-gainnet", signed(r2(rn.net - rc.net)));
+  }
+  ["s5-cur","s5-new","s5-pretax","s5-state"].forEach(function(id){ on(id, calcRaise); });
+  on("s5-freq", calcRaise); on("s5-status", calcRaise);
+
+  /* 6. 401(k) Contribution Impact */
+  function calc401k(){
+    var gross = num("s6-salary"), pct = num("s6-pct");
+    var status = sel("s6-status"), statePct = num("s6-state");
+    var periods = parseInt(sel("s6-freq"), 10);
+    var contrib = r2(gross * pct / 100);
+    var r0 = calc(gross, status, 0, statePct);
+    var rc = calc(gross, status, contrib, statePct);
+    var cashNet = r2(gross - contrib - rc.total);
+    var drop = r2(r0.net - cashNet);
+    set("s6-saved", money(r2(r0.total - rc.total)));
+    set("s6-contrib", money(contrib));
+    set("s6-contribpp", money(per(contrib, periods)));
+    set("s6-fed0", money(r0.fed));
+    set("s6-fedc", money(rc.fed));
+    set("s6-ss", money(rc.ss));
+    set("s6-med", money(rc.med));
+    set("s6-totalc", money(rc.total));
+    set("s6-net0", money(r0.net));
+    set("s6-netc", money(cashNet));
+    set("s6-netcpp", money(per(cashNet, periods)));
+    set("s6-drop", money(drop));
+    set("s6-droppp", money(per(drop, periods)));
+  }
+  ["s6-salary","s6-pct","s6-state"].forEach(function(id){ on(id, calc401k); });
+  on("s6-freq", calc401k); on("s6-status", calc401k);
+
+  calcSalary(); calcHourly(); calcOvertime(); calcReverse(); calcRaise(); calc401k();
+})();
+</script>
+</body>
+</html>
