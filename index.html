@@ -38,7 +38,8 @@
         { "@type": "Question", "name": "Does a 401(k) contribution lower my FICA taxes?", "acceptedAnswer": { "@type": "Answer", "text": "No. A 401(k)-style pre-tax contribution lowers your federal income tax only — it reduces the taxable income the federal brackets apply to. Social Security and Medicare are still calculated on your full gross pay, so they do not change when you raise your 401(k) contribution. On a $70,000 salary, contributing 10% saves $1,190.00 a year in federal tax while Social Security stays at $4,340.00." } },
         { "@type": "Question", "name": "How is overtime taxed?", "acceptedAnswer": { "@type": "Answer", "text": "Overtime pay is taxed exactly like regular pay — there is no special overtime tax rate. It is added to your gross pay and taxed through the same federal brackets and FICA rates. It can feel more heavily taxed because a bigger paycheck can push part of that week's pay into a higher marginal bracket for withholding purposes, and because your employer's payroll system annualises that one large check. Over the year, the tax on the overtime is just the tax on the extra income it represents." } },
         { "@type": "Question", "name": "What is the 2026 Social Security wage base?", "acceptedAnswer": { "@type": "Answer", "text": "The 2026 Social Security wage base is $184,500 — up from $176,100 in 2025. Social Security tax of 6.2% applies only to wages up to that amount, so the most any employee pays in Social Security tax in 2026 is $11,439.00. Wages above $184,500 are still subject to Medicare tax at 1.45%, plus the additional 0.9% Medicare tax above the $200,000 / $250,000 / $125,000 thresholds." } },
-        { "@type": "Question", "name": "Is this tax advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates based on the 2026 federal brackets, the 2026 standard deduction and the published FICA rules, using the inputs you enter. They do not know your exact withholding elections, state and local taxes, or other deductions, and they are not tax advice. For your actual withholding or a tax decision, check the IRS website or talk to a qualified tax professional." } }
+        { "@type": "Question", "name": "Is this tax advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates based on the 2026 federal brackets, the 2026 standard deduction and the published FICA rules, using the inputs you enter. They do not know your exact withholding elections, state and local taxes, or other deductions, and they are not tax advice. For your actual withholding or a tax decision, check the IRS website or talk to a qualified tax professional." } },
+        { "@type": "Question", "name": "How is time-and-a-half overtime calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Time-and-a-half pays overtime hours at 1.5 times your regular hourly rate. Under the federal Fair Labor Standards Act, overtime generally means hours over 40 in a workweek, so at $22 an hour your overtime rate is $33.00 an hour — 8 overtime hours add $264.00 to that week's gross pay. Overtime is taxed exactly like regular pay, with no special overtime tax rate. Guide 4 above works two full examples step by step." } }
       ]
     }
   ]
@@ -303,7 +304,7 @@
             <div class="stat"><div class="v" id="s3-total">$9,509.40</div><div class="k">Total tax / yr</div></div>
             <div class="stat"><div class="v" id="s3-netyr">$49,978.60</div><div class="k">Net pay / yr</div></div>
           </div>
-          <p class="formula">How it works: <code>weekly gross = rate × regular hrs + rate × multiplier × OT hrs</code>, annualised over 52 weeks, then taxed through the same 2026 engine. Overtime is taxed exactly like regular pay — there is no special overtime tax rate.</p>
+          <p class="formula">How it works: <code>weekly gross = rate × regular hrs + rate × multiplier × OT hrs</code>, annualised over 52 weeks, then taxed through the same 2026 engine. Overtime is taxed exactly like regular pay — there is no special overtime tax rate. <a href="#guide-4">Guide 4 explains time-and-a-half step by step.</a></p>
         </div>
         <p class="help">Estimate only. The default 1.5× multiplier is the common US overtime premium; set 2× if your employer pays double time.</p>
       </article>
@@ -445,7 +446,7 @@
 
   <section id="guides">
     <h2 class="sec">Paycheck guides</h2>
-    <p class="secsub">Three short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above.</p>
+    <p class="secsub">Four short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above.</p>
 
     <article class="guide">
       <h3>Guide 1 — How to calculate your paycheck by hand</h3>
@@ -470,6 +471,15 @@
       <p>What you keep depends on which brackets the new money passes through, plus FICA: 7.65% of the raise goes to Social Security and Medicare until the Social Security wage base is reached, then 1.45% above it. For a single filer in 2026, a raise that sits entirely inside the 22% bracket loses 22% + 7.65% ≈ 29.65% to federal tax and FICA, so you keep about 70 cents of each extra dollar before any state tax. A raise that straddles a bracket boundary keeps a blended amount — part taxed at the old rate, part at the new.</p>
       <p class="worked"><b>Worked example:</b> a raise from $60,000 to $66,000, single filer, paid biweekly. At $60,000 the net is <b>$50,390.00</b> a year ($1,938.08 per paycheck); at $66,000 the net is <b>$55,211.00</b> a year ($2,123.50 per paycheck). The $6,000 gross raise becomes <b>+$4,821.00</b> of net pay — <b>+$185.42 per biweekly paycheck</b>. You keep about 80% of this raise, because most of the new money is still taxed at 12%, with only the top slice reaching the 22% bracket.</p>
       <p class="cta">Try your own raise in <a href="#tool-raise">Tool 5 — Pay Raise Calculator</a>.</p>
+    </article>
+
+    <article class="guide" id="guide-4">
+      <h3>Guide 4 — Overtime pay: how time-and-a-half works</h3>
+      <p>Time-and-a-half means your overtime hours are paid at 1.5 times your regular hourly rate. Under the federal Fair Labor Standards Act (FLSA), non-exempt hourly workers are generally owed that 1.5× premium for hours over 40 in a workweek — so "overtime" on this page always means hours above 40 in the week, paid at 1.5× the regular rate. A few states add their own daily-overtime rules on top of the federal weekly rule, and some employers pay double time (2×) for Sundays or holidays; this tool models the federal weekly rule, and you can change the multiplier to 2× if your employer pays double time.</p>
+      <p>The maths has three steps. First, regular pay: your rate times your regular hours (up to 40). Second, your overtime rate: your regular rate times 1.5. Third, overtime pay: that overtime rate times your overtime hours. Add the two together and you have gross pay for the week. The same 2026 federal engine then taxes the total — overtime is taxed exactly like regular pay, with no special overtime tax rate. One quirk to expect: a week with a lot of overtime can <i>look</i> heavily taxed, because payroll software annualises that one large check and withholds as if every week were that big. Over the year, the tax on the overtime is just the tax on the extra income it represents.</p>
+      <p class="worked"><b>Worked example:</b> $22 an hour, 40 regular hours plus 8 overtime hours, paid weekly. Straight-time pay: 40 × $22 = <b>$880.00</b>. Overtime rate: $22 × 1.5 = <b>$33.00</b> an hour. Overtime pay: 8 × $33.00 = <b>$264.00</b>. Gross for the week: $880.00 + $264.00 = <b>$1,144.00</b> ($59,488.00 a year). Run through the 2026 engine (single filer, no pre-tax deductions, no state tax), the net is <b>$961.13</b> a week — the 8 overtime hours add $264.00 of gross pay to the week.</p>
+      <p class="worked"><b>Second example:</b> $25 an hour, 40 regular hours plus 5 overtime hours, paid weekly. Straight-time pay: 40 × $25 = <b>$1,000.00</b>. Overtime rate: $25 × 1.5 = <b>$37.50</b> an hour. Overtime pay: 5 × $37.50 = <b>$187.50</b>. Gross for the week: $1,000.00 + $187.50 = <b>$1,187.50</b> ($61,750.00 a year), and the same 2026 engine gives a net of <b>$996.08</b> a week.</p>
+      <p class="cta">Try your own hours in <a href="#tool-overtime">Tool 3 — Overtime Paycheck Calculator</a>.</p>
     </article>
   </section>
 
@@ -498,6 +508,10 @@
       <div class="ans">Overtime pay is taxed exactly like regular pay — there is no special overtime tax rate. It is added to your gross pay and taxed through the same federal brackets and FICA rates. It can feel more heavily taxed because a bigger paycheck can push part of that week's pay into a higher marginal bracket for withholding purposes, and because your employer's payroll system annualises that one large check. Over the year, the tax on the overtime is just the tax on the extra income it represents.</div>
     </details>
     <details>
+      <summary>How is time-and-a-half overtime calculated?</summary>
+      <div class="ans">Time-and-a-half pays overtime hours at 1.5 times your regular hourly rate. Under the federal Fair Labor Standards Act, overtime generally means hours over 40 in a workweek, so at $22 an hour your overtime rate is $33.00 an hour — 8 overtime hours add $264.00 to that week's gross pay. Overtime is taxed exactly like regular pay, with no special overtime tax rate. Guide 4 above works two full examples step by step.</div>
+    </details>
+    <details>
       <summary>What is the 2026 Social Security wage base?</summary>
       <div class="ans">The 2026 Social Security wage base is $184,500 — up from $176,100 in 2025. Social Security tax of 6.2% applies only to wages up to that amount, so the most any employee pays in Social Security tax in 2026 is $11,439.00. Wages above $184,500 are still subject to Medicare tax at 1.45%, plus the additional 0.9% Medicare tax above the $200,000 / $250,000 / $125,000 thresholds.</div>
     </details>
@@ -521,6 +535,7 @@
       <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
       <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
       <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
+      <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a>
     </div>
   </section>
 
